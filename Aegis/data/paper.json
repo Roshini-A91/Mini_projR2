@@ -1,0 +1,152 @@
+{
+  "title": "Explainable AI for Predictive Maintenance in Industrial IoT: A Unified Study of SHAP, LIME, and Counterfactual Explanations with Trust Caliberation.",
+  "assets": 60,
+  "accuracy": "97.2",
+  "log_loss": [
+    "0.061",
+    "0.056"
+  ],
+  "brier": [
+    "0.0182",
+    "0.0174"
+  ],
+  "ece": [
+    "0.012",
+    "0.007"
+  ],
+  "validity": [
+    "74.5",
+    "51.6",
+    "95.7"
+  ],
+  "errors": [
+    "5",
+    "120",
+    "13",
+    "160"
+  ],
+  "tiers": [
+    "96%/0%/4%",
+    "97.4%"
+  ],
+  "config": [
+    [
+      "Parameter",
+      "Value"
+    ],
+    [
+      "Horizon, window",
+      "H=L=30 cycles"
+    ],
+    [
+      "Ensemble",
+      "GBDT (150 trees, depth 3); RF (100 trees, depth 12)"
+    ],
+    [
+      "Top-k; LIME",
+      "k=5; N=2000, K=8, 5 seeds"
+    ],
+    [
+      "Stability",
+      "R=10, ϵ=0.05 on the lower half of features by ϕi"
+    ],
+    [
+      "SHAP background",
+      "50 samples"
+    ],
+    [
+      "Counterfactual",
+      "δ=0.05, I=50"
+    ],
+    [
+      "Instances",
+      "120 test (class-balanced), 160 calibration"
+    ],
+    [
+      "Hardware",
+      "cloud CPU container (not edge hardware)"
+    ]
+  ],
+  "explainers": [
+    [
+      "Metric",
+      "TreeSHAP",
+      "LIME",
+      "CF"
+    ],
+    [
+      "Deletion fidelity Δk",
+      "0.33 [0.28,0.39]",
+      "0.28 [0.24,0.34]",
+      "n/a"
+    ],
+    [
+      "Validity V",
+      "n/a",
+      "n/a",
+      "0.75 [0.52,0.96]"
+    ],
+    [
+      "Stability SJ",
+      "0.99 [0.99,1.00]",
+      "0.76 [0.73,0.79]",
+      "0.97 [0.93,0.99]"
+    ],
+    [
+      "Size (features/edits)",
+      "5",
+      "8",
+      "1.8"
+    ],
+    [
+      "Latency med./p95 (ms)",
+      "9 / 20",
+      "44 / 61",
+      "74 / 899"
+    ]
+  ],
+  "ablation": [
+    [
+      "Variant",
+      "Fitted w",
+      "AUROC",
+      "AURC"
+    ],
+    [
+      "C only",
+      "(1, 0, 0)",
+      "0.918",
+      "0.0047"
+    ],
+    [
+      "C+S",
+      "(1, 0, 0)",
+      "0.918",
+      "0.0047"
+    ],
+    [
+      "C+R",
+      "(1, 0, 0)",
+      "0.918",
+      "0.0047"
+    ],
+    [
+      "C+S+R",
+      "(1, 0, 0)",
+      "0.918",
+      "0.0047"
+    ]
+  ],
+  "metadata": {
+    "filename": "miniproj.ieeedoc (1) new.docx",
+    "sha256": "6afe7e405e438fe5624054bda5fd7844fb9ac3321600d09c77538c27638678bb",
+    "algorithms": 6,
+    "references": 59
+  },
+  "short_version": {
+    "filename": "miniproj.ieeedoc- final (1) new (1) (1) (1).docx",
+    "sha256": "47f152fbe87db279fbc633cdcde02a64f5efa9b0559f3d1429d331aa7312e586",
+    "algorithms": 4,
+    "references": 38
+  }
+}

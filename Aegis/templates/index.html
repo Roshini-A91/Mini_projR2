@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aegis · Predictive maintenance</title>
+    <link rel="icon" href="/static/shield.svg" />
+    <link rel="stylesheet" href="/static/css/app.css" />
+    <script defer src="/static/js/core.js"></script>
+    <script defer src="/static/js/charts.js"></script>
+    <script defer src="/static/js/overview.js"></script>
+    <script defer src="/static/js/analyze.js"></script>
+    <script defer src="/static/js/import.js"></script>
+    <script defer src="/static/js/live.js"></script>
+    <script defer src="/static/js/model.js"></script>
+    <script defer src="/static/js/docs.js"></script>
+    <script defer src="/static/js/main.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <div class="shade" id="shade"></div>
+    <aside id="sidebar">
+      <a class="brand" href="#overview"
+        ><img src="/static/shield.svg" alt="" width="38" height="42" />AEGIS</a
+      >
+      <nav aria-label="Main navigation" id="nav"></nav>
+      <div class="sidebottom">
+        <a id="status" href="#model"><i class="dot"></i>Model online<small id="source"></small></a>
+        <button id="theme"></button>
+      </div>
+    </aside>
+    <div class="shell">
+      <header>
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-controls="sidebar"
+          aria-expanded="false"
+        ></button>
+        <div class="crumb">
+          <span>Workspace</span> <span aria-hidden="true">/</span> <b id="location">Overview</b>
+        </div>
+        <button id="search" aria-label="Search machines"></button>
+        <button id="alerts" aria-label="Recent alerts"></button>
+      </header>
+      <main id="main" tabindex="-1"><div class="skeleton"></div></main>
+      <footer id="foot"></footer>
+    </div>
+    <dialog id="modal" aria-labelledby="modaltitle">
+      <div class="row">
+        <h2 id="modaltitle"></h2>
+        <button id="close" aria-label="Close dialog">×</button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+    <div role="status" id="toast" aria-live="polite"></div>
+  </body>
+</html>
